@@ -1,0 +1,38 @@
+
+*, 
+*::after,
+*::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.tabHeadding {
+    list-style: none;
+    display: flex;
+    background-color: #333;
+}
+
+
+.tabHeadding li {
+   flex-grow: 1;
+   color: #fff;
+   padding: 10px;
+   cursor: pointer;
+   text-transform: uppercase;
+}
+
+.tabHeadding li.active{
+    background-color: orange;
+}
+
+
+.tabContent .card {
+    display: none;
+}
+
+.tabContent .card.active {
+    display: block;
+}
+
